@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated": "2026-12-13T16:02:30Z",
- "source_commit": "b6d23e9",
+ "generated": "2026-12-14T17:30:04Z",
+ "source_commit": "7ce6702",
  "apps": [
   {
    "id": "cleanyourtv-launcher",
@@ -539,23 +539,23 @@
    "name": "SmartTube",
    "package": "org.smarttube.stable",
    "category": "视频",
-   "source_url": "https://github.com/yuliskov/SmartTube/releases/tag/32.80s",
-   "version": "32.80",
-   "version_code": 2470,
-   "apk_url": "https://github.com/yuliskov/SmartTube/releases/download/32.80s/SmartTube_stable_32.80_armeabi-v7a.apk",
-   "sha256": "f90eea37b474f848ba37e8bfc37df5ab31517aa41e12d0d38e185e62378488b8",
-   "size": 25569109,
+   "source_url": "https://github.com/yuliskov/SmartTube/releases/tag/32.97s",
+   "version": "32.97",
+   "version_code": 2487,
+   "apk_url": "https://github.com/yuliskov/SmartTube/releases/download/32.97s/SmartTube_stable_32.97_armeabi-v7a.apk",
+   "sha256": "fd5da3b3c83818431bcd994a44ecc3f5a4a8d8605d16ba40ab8fabf5f83d1f9f",
+   "size": 25680390,
    "abi": "armeabi-v7a",
    "min_sdk": 17,
    "license": "MIT",
    "notes": "开源无广告 YouTube 电视客户端（需能访问 YouTube）。armeabi-v7a 版适合大多数电视",
    "verified": {
-    "date": "2026-11-20",
+    "date": "2026-12-14",
     "method": "auto-update: GitHub latest release; sha256 computed (= asset digest when provided); aapt package/versionCode checked; target/ABI checked; signer unchanged"
    },
    "mirrors": [
-    "https://orrvtvbox.20090212.xyz/rvbox/apps/SmartTube_stable_32.80_armeabi-v7a-f90eea37.apk",
-    "https://github.com/yuliskov/SmartTube/releases/download/32.80s/SmartTube_stable_32.80_armeabi-v7a.apk"
+    "https://orrvtvbox.20090212.xyz/rvbox/apps/SmartTube_stable_32.97_armeabi-v7a-fd5da3b3.apk",
+    "https://github.com/yuliskov/SmartTube/releases/download/32.97s/SmartTube_stable_32.97_armeabi-v7a.apk"
    ],
    "releases_url": "https://github.com/yuliskov/SmartTube/releases",
    "signer_sha256": "109735aa24fe85e2e1623ebb3b1ecc4bf4263f4c6374e4411d646bfa2eda482a",
@@ -570,14 +570,15 @@
     ]
    },
    "previous": {
-    "version": "32.71",
-    "version_code": 2461,
-    "apk_url": "https://github.com/yuliskov/SmartTube/releases/download/32.71s/SmartTube_stable_32.71_armeabi-v7a.apk",
-    "source_url": "https://github.com/yuliskov/SmartTube/releases/tag/32.71s",
-    "sha256": "288e8caaa11417f6b64d2a7f906cead85c0b8a9bb5904753d7cb4f79d117d023",
-    "size": 25517725,
+    "version": "32.80",
+    "version_code": 2470,
+    "apk_url": "https://github.com/yuliskov/SmartTube/releases/download/32.80s/SmartTube_stable_32.80_armeabi-v7a.apk",
+    "source_url": "https://github.com/yuliskov/SmartTube/releases/tag/32.80s",
+    "sha256": "f90eea37b474f848ba37e8bfc37df5ab31517aa41e12d0d38e185e62378488b8",
+    "size": 25569109,
     "mirrors": [
-     "https://orrvtvbox.20090212.xyz/rvbox/apps/SmartTube_stable_32.71_armeabi-v7a-288e8caa.apk"
+     "https://orrvtvbox.20090212.xyz/rvbox/apps/SmartTube_stable_32.80_armeabi-v7a-f90eea37.apk",
+     "https://github.com/yuliskov/SmartTube/releases/download/32.80s/SmartTube_stable_32.80_armeabi-v7a.apk"
     ]
    }
   },
