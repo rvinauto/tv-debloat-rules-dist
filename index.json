@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "repo": "rvinauto/tv-debloat-rules-dist",
- "generated": "2026-12-21T08:59:23Z",
- "source_commit": "2833011",
+ "generated": "2026-12-23T08:50:28Z",
+ "source_commit": "8009f6c",
  "models": [
   {
    "id": "acer-ar55ar2851udpro",
