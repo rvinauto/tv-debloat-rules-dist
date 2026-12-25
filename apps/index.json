@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated": "2026-12-23T08:50:28Z",
- "source_commit": "8009f6c",
+ "generated": "2026-12-25T09:03:54Z",
+ "source_commit": "6365a6f",
  "apps": [
   {
    "id": "cleanyourtv-launcher",
@@ -54,12 +54,12 @@
    "name": "Aerial 桌面（最新版）",
    "package": "app.orchard.tv",
    "category": "桌面",
-   "source_url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.35",
-   "version": "2.35",
-   "version_code": 197,
-   "apk_url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.35/aerial-standard.apk",
-   "sha256": "4828a2fc07bc091f84da16052d6a517c38c9a37989fcceeccbb37f5c167a0750",
-   "size": 3274828,
+   "source_url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.36",
+   "version": "2.36",
+   "version_code": 199,
+   "apk_url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.36/aerial-standard.apk",
+   "sha256": "922d96822c07c44b0d4e81823f9c6f8e74df2df2fd5c19c2bbf2d3f27faebe83",
+   "size": 3277982,
    "abi": "全部",
    "min_sdk": 21,
    "license": "MIT",
@@ -72,7 +72,7 @@
     "repo": "https://github.com/pengchujin/aerial-tv",
     "author": "pengchujin",
     "license": "MIT",
-    "tag": "v2.35",
+    "tag": "v2.36",
     "variant": "standard"
    },
    "sensitive_permissions": [
@@ -83,12 +83,12 @@
     "WRITE_SECURE_SETTINGS"
    ],
    "verified": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "method": "auto-update: GitHub latest release; sha256 computed (= asset digest when provided); aapt package/versionCode checked; target/ABI checked; signer unchanged; HOME present"
    },
    "mirrors": [
-    "https://orrvtvbox.20090212.xyz/rvbox/apps/aerial-tv-standard-v2.35-4828a2fc.apk",
-    "https://github.com/pengchujin/aerial-tv/releases/download/v2.35/aerial-standard.apk"
+    "https://orrvtvbox.20090212.xyz/rvbox/apps/aerial-tv-standard-v2.36-922d9682.apk",
+    "https://github.com/pengchujin/aerial-tv/releases/download/v2.36/aerial-standard.apk"
    ],
    "compat_attribution": {
     "source": "https://github.com/pengchujin/aerial-tv/blob/v1.37/README.md#已验证的电视",
@@ -296,15 +296,15 @@
     "PACKAGE_USAGE_STATS"
    ],
    "previous": {
-    "version": "2.34",
-    "version_code": 195,
-    "apk_url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.34/aerial-standard.apk",
-    "source_url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.34",
-    "sha256": "1382866390b2cb68ffed6b1e663c925a57ee40364c00f1fec05a9aaf94797768",
-    "size": 3274250,
+    "version": "2.35",
+    "version_code": 197,
+    "apk_url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.35/aerial-standard.apk",
+    "source_url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.35",
+    "sha256": "4828a2fc07bc091f84da16052d6a517c38c9a37989fcceeccbb37f5c167a0750",
+    "size": 3274828,
     "mirrors": [
-     "https://orrvtvbox.20090212.xyz/rvbox/apps/aerial-tv-standard-v2.34-13828663.apk",
-     "https://github.com/pengchujin/aerial-tv/releases/download/v2.34/aerial-standard.apk"
+     "https://orrvtvbox.20090212.xyz/rvbox/apps/aerial-tv-standard-v2.35-4828a2fc.apk",
+     "https://github.com/pengchujin/aerial-tv/releases/download/v2.35/aerial-standard.apk"
     ]
    }
   },
