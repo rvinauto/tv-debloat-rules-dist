@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated": "2026-12-28T09:52:17Z",
- "source_commit": "0799aa4",
+ "generated": "2026-12-30T09:23:22Z",
+ "source_commit": "4237dab",
  "apps": [
   {
    "id": "moyingshi-mobile-arm64",
